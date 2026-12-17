@@ -1,10 +1,14 @@
-# mini-atoms
+# Mini Atoms
+
+> **AI-driven lightweight app platform** — compiles natural language into structured `Spec` definitions and renders live CRUD apps (no codegen).  
+> `Go 1.25` · `Gin` · `GORM` · `SQLite` · `HTMX` · `Alpine.js` · `Tailwind CSS` · `DeepSeek`
 
 一个 AI 驱动的轻量应用生成平台（MVP）。
 
 用户用自然语言描述需求，系统生成结构化 `Spec`，并基于 `Spec` 渲染可运行应用（不是代码生成），支持多轮迭代、发布与分享。
 
-详细介绍：https://my.feishu.cn/wiki/EwsgwvMeLiTrLVkdR3WcOUGZnjf
+- 设计与实现博文：[Mini Atoms 设计与实现](https://blog.jaxrene.dev/posts/66)
+- 详细文档：[Feishu Wiki](https://my.feishu.cn/wiki/EwsgwvMeLiTrLVkdR3WcOUGZnjf)
 
 ## 功能特性
 
