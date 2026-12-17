@@ -10,6 +10,17 @@
 - 设计与实现博文：[Mini Atoms 设计与实现](https://blog.jaxrene.dev/posts/66)
 - 详细文档：[Feishu Wiki](https://my.feishu.cn/wiki/EwsgwvMeLiTrLVkdR3WcOUGZnjf)
 
+## 架构概览 (Architecture)
+
+```mermaid
+flowchart LR
+    Prompt["Natural Language Requirement"] --> Gen["AI Generator (DeepSeek / Stub)"]
+    Gen --> Spec["Structured Spec & Validator (internal/spec)"]
+    Spec --> Store["SQLite + GORM (internal/store)"]
+    Spec --> Render["Spec App Renderer (internal/apprender)"]
+    Render --> Live["Published App (/p/{slug}) & Share (/share/{slug})"]
+```
+
 ## 功能特性
 
 - 本地账号注册 / 登录（Cookie Session）
